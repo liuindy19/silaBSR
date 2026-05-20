@@ -38,7 +38,69 @@
             <div class="container">
                 <h1>Ajukan Layanan Akademik</h1>
                 <p class="section-desc">Lengkapi form di bawah untuk mengajukan layanan akademik Anda.</p>
-                <p><em>Form pengajuan akan tersedia pada tahap berikutnya.</em></p>
+                <!-- Awal Form -->
+                <form action ="#" method="post" class="form-card">
+                    <fieldset>
+                        <legend>Data Pengajuan</legend>
+                        <!-- Field Nama -->
+                        <div class ="form-group">
+                            <label for="fullname">Nama Lengkap</label>
+                            <input type="text" id="fullname" name ="fullname" placeholder="Masukkan Nama Anda" required>
+                        </div>
+                        <!-- Nim dan Prodi -->
+                        <!-- Styling row -->
+                        <div class="form-row">
+                            <!-- Nim -->
+                            <div class ="form-group">
+                                <label for="nim">NIM</label>
+                                <input type="text" id ="nim" name="nim" placeholder="Masukkan NIM anda" required maxlength="9">
+                            </div>
+                            <!-- Prodi -->
+                            <div class ="form-group">
+                                <label for ="prodi">Program Studi</label>
+                                <select id="prodi" name ="prodi" required>
+                                <option>Pilih Program Studi</option>
+                                <option value="Sistem Informasi">Sistem Informasi</option>
+                                <option value="Teknik Informatika">Teknik Informatika</option>
+                                <option value="Manajemen">Manajemen</option>      
+                                <option value="Akuntansi">Akuntansi</option>                                                                              
+                                </select>
+                            </div>
+                        </div>
+                        <!-- Layanan dan Tanggal -->
+                        <div class="form-row">
+                            <!-- Layanan -->
+                            <div class="form-group">
+                                <label for="layanan">Jenis Layanan</label>
+                                <select id="layanan" name="layanan" required>
+                                    <option>Pilih Jenis Layanan</option>
+                                    <option value="SKA">SKA-Surat Aktif Kuliah</option>
+                                    <option value="CAK">CAK-Cuti Akademik</option>         
+                                    <option value="TNM">TNM-Transkip Akademik</option>
+                                    <option value="PDA">PDA-Perubahan Akademik</option>                                                                                              
+                                </select>
+                            </div>
+                            <!-- Tanggal -->
+                            <div class="form-group">
+                                <label for="tanggal">Tanggal Pengajuan</label>
+                                <input type="date" id="tanggal"name="tanggal" required>                            
+                            </div>
+                            <!-- Keterangan -->
+                            <div>
+                                <label for="keterangan">Keterangan (Opsional)</label>
+                                <textarea id="keterangan" name="keterangan" placeholder="Jelaskan alasan pengajuan anda..."></textarea>
+                            </div>
+                            <!-- Tombol Submit dan Reset -->
+                            <div class="form-action">
+                                <button type="submit" class="btn btn-primary">Ajukan Sekarang</button>
+                                <button type ="reset"class="btn btn-outline">Reset</button>
+                            </div>
+
+                        </div>
+                   </fieldset>
+
+                </form>
+
             </div>
         </section>
     </main>
